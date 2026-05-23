@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+/* Center page content */
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* Common card style */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+  margin: 20px 0;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #333;
+}
